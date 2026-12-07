@@ -8,8 +8,8 @@
 const SITE_CONFIG = {
   name: "SK Shocker",
   tagline: "Smooth Ride, Strong Shocker",
-  phone: "XXXXXXXXXX", // e.g. "9876543210"
-  whatsapp: "91XXXXXXXXXX", // Country code + 10-digit number (no '+' or spaces)
+  phone: "9783449820", // e.g. "9876543210"
+  whatsapp: "919783449820", // Country code + 10-digit number (no '+' or spaces)
   email: "sunilkumarsoni@gmail.com",
   address: "Main Road, Padampur, near Dahlia Motors",
   mapQuery: "Main Road, Padampur near Dahlia Motors",
