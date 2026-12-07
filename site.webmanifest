@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "SK Shocker — Padampur",
+  "short_name": "SK Shocker",
+  "description": "Two-wheeler bike shocker and meter repair shop in Padampur with 2 months warranty.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
