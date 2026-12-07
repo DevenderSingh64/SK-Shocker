@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <rect width="600" height="420" fill="#18181D"/>
+  <rect x="16" y="16" width="568" height="388" rx="14" fill="none" stroke="#FF6A00" stroke-width="2" stroke-dasharray="10 8" opacity="0.65"/>
+  <circle cx="300" cy="155" r="56" fill="#23232B" stroke="#FFC107" stroke-width="3"/>
+  <path d="M300 120 L330 135 V158 C330 176 317 188 300 194 C283 188 270 176 270 158 V135 Z" fill="none" stroke="#FF6A00" stroke-width="4"/>
+  <path d="M288 156 L297 165 L314 146" fill="none" stroke="#FFC107" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="255" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="bold">Genuine Oil Seals &amp; 2-Month Warranty</text>
+  <text x="300" y="288" text-anchor="middle" fill="#FFC107" font-family="sans-serif" font-size="14" font-weight="bold">PHOTO SLOT 6 — REPLACE WITH REAL SHOP PHOTO</text>
+  <text x="300" y="315" text-anchor="middle" fill="#9CA3AF" font-family="sans-serif" font-size="13">assets/gallery-6.svg</text>
+</svg>

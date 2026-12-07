@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <rect width="600" height="420" fill="#18181D"/>
+  <rect x="16" y="16" width="568" height="388" rx="14" fill="none" stroke="#FF6A00" stroke-width="2" stroke-dasharray="10 8" opacity="0.65"/>
+  <circle cx="300" cy="155" r="56" fill="#23232B" stroke="#FF6A00" stroke-width="3"/>
+  <g stroke="#FFC107" stroke-width="4" fill="none">
+    <circle cx="300" cy="155" r="32"/>
+    <line x1="300" y1="155" x2="320" y2="136" stroke="#FF6A00" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="300" cy="155" r="5" fill="#FFC107"/>
+  </g>
+  <text x="300" y="255" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="bold">Analog &amp; Digital Meter Calibration</text>
+  <text x="300" y="288" text-anchor="middle" fill="#FFC107" font-family="sans-serif" font-size="14" font-weight="bold">PHOTO SLOT 3 — REPLACE WITH REAL SHOP PHOTO</text>
+  <text x="300" y="315" text-anchor="middle" fill="#9CA3AF" font-family="sans-serif" font-size="13">assets/gallery-3.svg</text>
+</svg>
